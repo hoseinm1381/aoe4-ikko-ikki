@@ -1,4 +1,14 @@
 {
-  "schema": "garrison.publisher/v1",
-  "mods": {}
+  "mods": {
+    "ikko_ikki": {
+      "sha256": "d26b331d1adb5d17b21e89178399bc2bb71e486cadc261ebb33fa64d334cf3d2",
+      "tags": [
+        "civilization",
+        "japanese",
+        "variant"
+      ],
+      "version": "0.2.3"
+    }
+  },
+  "schema": "garrison.publisher/v1"
 }
