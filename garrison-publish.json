@@ -1,13 +1,13 @@
 {
   "mods": {
     "ikko_ikki": {
-      "sha256": "68c8d0fb12191553a43ab1fcf779f69f0ff4154fb1e69156638239eec277409c",
+      "sha256": "613921f2d6deeae119e6aa95382a14d4a9f83f3fcc729bcb8508351332e254e4",
       "tags": [
         "civilization",
         "japanese",
         "variant"
       ],
-      "version": "0.2.4"
+      "version": "0.2.5"
     }
   },
   "schema": "garrison.publisher/v1"
