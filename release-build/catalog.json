@@ -1,0 +1,12 @@
+{
+  "version": "0.2.6",
+  "date": "2026-12-24",
+  "changes": "Refresh the catalog flag to match the in-game artwork. Keep the existing Dominion fix and gameplay unchanged.",
+  "base": {
+    "name": "ikko_ikki-0.2.5.zip",
+    "version": "0.2.5",
+    "zip": "613921f2d6deeae119e6aa95382a14d4a9f83f3fcc729bcb8508351332e254e4",
+    "sga": "e8a1b120be64e1f19879ed0e4f5d37e48ee771c3d95ace424612198683a05c05"
+  },
+  "cover_sha256": "e3b8e14a5d6e5762e7244cf28dea0830bb39facad9b216dd20c472288d2757fe"
+}
