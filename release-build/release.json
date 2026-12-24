@@ -1,0 +1,30 @@
+{
+  "id": "ikko_ikki",
+  "mod_key": "ikko_ikki_garrison",
+  "version": "0.2.4",
+  "date": "2026-12-24",
+  "owner": "50a5f053b54d46119d6f2e13cddd5fb8",
+  "base": {
+    "name": "ikko_ikki-0.2.3.zip",
+    "version": "0.2.3",
+    "tag": "ikko_ikki-v0.2.3",
+    "zip": "d26b331d1adb5d17b21e89178399bc2bb71e486cadc261ebb33fa64d334cf3d2",
+    "sga": "6321199d8d1245412e5247ee68352a8a2cd3a05dae2e86097d0973caa04012a7"
+  },
+  "simulation": "scar/garrison/ikko_ikki/dispatcher.scar",
+  "members": {
+    "garrison/civilizations.json": "ee964cbca96de403c9e49a3967899e3f3be8b2369777b44103f85d0e5a75f7b6",
+    "scar/garrison/ikko_ikki/dispatcher.scar": "4563b7ec30fac3442d352d6ac84f0d8bddd433654229578c299defc992ffe61b",
+    "ui/icons/garrison/ikko_ikki/presentation/flag_list_small.rrtex": "9b23025ef7e9af42a5a4d9f88cf87f8b977aa37d143fe278e962470f1860f3be",
+    "ui/images/garrison/ikko_ikki/presentation/flag_background.rrtex": "fb541eb33913a22b29264aeb502ca1895092c0c97a6617118ebdd6e66adf3e08",
+    "ui/images/garrison/ikko_ikki/presentation/flag_fade.rrtex": "5050ddcc12f72d1c42337b2c72b796bab3ec2519026fa31fb5f81abe66185b4a",
+    "ui/images/garrison/ikko_ikki/presentation/flag_list.rrtex": "1c7e5d4737ce32376ab2b23e80f2137978020aa4eb39c124264aa72bfd5fe897",
+    "ui/images/garrison/ikko_ikki/presentation/flag_list_small.rrtex": "ac9361a504ddff081da9dabda4bf544f1cf87ae1d237f8682bd70e2e42290c53",
+    "ui/images/garrison/ikko_ikki/presentation/flag_loading.rrtex": "1ad4b8c8aa103a9ba4e3789f7ac8d68205060b520a85248096454e845b248d1d",
+    "ui/images/garrison/ikko_ikki/presentation/flag_mastery.rrtex": "7251266d052c80e071a2855540ca3fbb0463bebc0bd0a8644e41ea9c788dc79d",
+    "ui/images/garrison/ikko_ikki/presentation/flag_pattern.rrtex": "9ea9409a59482badd3f61de7dec73beb8962343ef1c65c964409aeb8169622bd",
+    "ui/images/garrison/ikko_ikki/presentation/flag_secondary.rrtex": "521de29cfd3c39d0f36c565c30fcbd243334611d1caa26116e05e707a1834b9e",
+    "ui/images/garrison/ikko_ikki/presentation/flag_secondary_small.rrtex": "e138aa72a1339d61eb2be9f129944718defcd10408e8bf8f907532db0657c0ad"
+  },
+  "changes": "Accumulates simultaneous mining deliveries in stable villager order. Updates lobby flags, the loading screen, player card, HUD and mastery banner. Keeps the original tile."
+}
